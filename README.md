@@ -4,7 +4,7 @@
 - **Nama:** Linda Arumsari
 - **NIM:** 260040085
 - **Kelas:** CA254
-- **Mata Kuliah:** Pengembanan Web Sisi Klien 
+- **Mata Kuliah:** Pengembangan Web Sisi Klien 
 - **Dosen:** Bapak Gede Sastrawangsa, S.T., M.T.
 
 ## Deskripsi Proyek
@@ -35,6 +35,9 @@ Gunakan data berikut untuk mencoba fitur login:
 
 ## URL GitHub Pages
 `https://keninda.github.io/Tugas-PekanOlahraga/`
+
+## URL GitHub Repository
+`https://github.com/Keninda/Tugas-PekanOlahraga/`
 
 ## Penjelasan Konsep Web
 - **HTML Semantik:** Menggunakan tag `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, dan `<footer>` untuk struktur yang jelas.

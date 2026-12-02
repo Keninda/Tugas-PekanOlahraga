@@ -1,3 +1,11 @@
+/**
+ * app.js — Logika utama aplikasi
+ * - Data cabang olahraga
+ * - Validasi form pendaftaran
+ * - Render tabel peserta
+ * - Dashboard: jumlah peserta per cabang
+ */
+
 const REG_KEY = "pom_registrations";
 let filterAktif = "Semua"; 
 
@@ -44,6 +52,7 @@ function pindahHalaman(targetId) {
     if(hero) hero.classList.remove("hidden");
     if(navHeader) navHeader.classList.remove("solid");
   } else {
+    
     // PINDAH HALAMAN: Hilangkan piala, beri warna solid navbar agar menu terbaca
     if(hero) hero.classList.add("hidden");
     if(navHeader) navHeader.classList.add("solid");

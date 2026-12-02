@@ -1,0 +1,27 @@
+name: Cek Kode Otomatis
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validasi:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil Kode dari Repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Cek Format HTML
+        run: npx --yes htmlhint "index.html"
+
+      - name: Cek Format CSS
+        run: |
+          npx --yes stylelint "css/**/*.css" \
+            --config '{"extends":"stylelint-config-standard"}' || true

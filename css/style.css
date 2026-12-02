@@ -21,7 +21,7 @@ body {
 }
 .hidden { display: none !important; }
 
-/* ===== 1. NAVIGASI MELAYANG (FIXED) ===== */
+/* ===== 1. NAVIGASI MELAYANG ===== */
 .nav-header {
   position: fixed;
   top: 0; left: 0;
@@ -112,7 +112,7 @@ body.page-inner .hero { display: none !important; }
 main {
   flex: 1;
   background: var(--bg);
-  /* Saat di halaman dalam, beri ruang untuk navbar fixed */
+  /* Saat di halaman dalam, beri ruang untuk navbar */
   padding-top: 0;
 }
 body.page-inner main { padding-top: calc(var(--header-h) + 20px); }
