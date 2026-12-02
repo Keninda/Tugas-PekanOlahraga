@@ -9,9 +9,9 @@ Dokumen ini berisi daftar skenario pengujian manual untuk memastikan seluruh fit
 ## 1. Pengujian Navigasi (Single Page Application)
 | ID | Skenario | Langkah | Hasil Diharapkan | Status |
 |:---|:---|:---|:---|:---|
-| N-01 | Pindah ke Halaman Cabang | Klik menu "Cabang" | Gambar piala hilang, daftar kartu cabang muncul. | ✅ Lulus |
-| N-02 | Kembali ke Beranda | Klik menu "Beranda" | Halaman kembali menampilkan gambar piala dan teks sambutan. | ✅ Lulus |
-| N-03 | Tombol Daftar Hero | Klik tombol "Daftar Sekarang" di Beranda | Langsung diarahkan ke halaman Form Pendaftaran. | ✅ Lulus |
+| N<br>01 | Pindah ke Halaman Cabang | Klik menu "Cabang" | Gambar piala hilang, daftar kartu cabang muncul. | ✅ Lulus |
+| N<br>02 | Kembali ke Beranda | Klik menu "Beranda" | Halaman kembali menampilkan gambar piala dan teks sambutan. | ✅ Lulus |
+| N<br>03 | Tombol Daftar Hero | Klik tombol "Daftar Sekarang" di Beranda | Langsung diarahkan ke halaman Form Pendaftaran. | ✅ Lulus 
 
 ## 2. Pengujian Form Pendaftaran & Validasi
 | ID | Skenario | Langkah | Hasil Diharapkan | Status |
