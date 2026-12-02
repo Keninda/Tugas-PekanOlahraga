@@ -51,3 +51,5 @@ Gunakan data berikut untuk mencoba fitur login:
 
 ## Catatan Keamanan
 Aplikasi ini menggunakan token dummy yang disimpan di `localStorage` untuk keperluan simulasi pembelajaran. Metode ini **tidak aman untuk aplikasi produksi** karena `localStorage` rentan terhadap serangan XSS dan tidak memiliki validasi dari server. Pada aplikasi nyata, autentikasi harus divalidasi oleh backend dan token disimpan menggunakan HttpOnly Cookie.
+
+**Proyek ini dibuat untuk memenuhi Tugas-1**
