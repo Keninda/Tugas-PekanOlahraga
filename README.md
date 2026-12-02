@@ -4,7 +4,7 @@
 - **Nama:** Linda Arumsari
 - **NIM:** 260040085
 - **Kelas:** CA254
-- **Mata Kuliah:** Pengembanan Web Sisi Klien 
+- **Mata Kuliah:** Pengembangan Web Sisi Klien 
 - **Dosen:** Bapak Gede Sastrawangsa, S.T., M.T.
 
 ## Deskripsi Proyek
